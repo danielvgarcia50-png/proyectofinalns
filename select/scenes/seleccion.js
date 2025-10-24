@@ -31,7 +31,8 @@ class Seleccion extends Phaser.Scene {
     }
 
     create() {
-        
+
+        console.log("peneeee");
         
         
         const gameWidth = this.sys.game.config.width;
@@ -276,5 +277,6 @@ class Seleccion extends Phaser.Scene {
         }, [], this);
     }
 }
+
 
 export default Seleccion;
